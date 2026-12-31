@@ -52,7 +52,7 @@ the settings for each editor and for a web page.
 
 ## How it works
 
-![You type a card number, the font looks at the neighbours of each character, a rule swaps the drawings, and the screen shows blocks. The stored characters never change.](.github/images/how-it-works.svg)
+![You type a card number, the font spots four groups of four digits, and it swaps the drawings. On your screen the number is covered. In the text it is still there.](.github/images/how-it-works.svg)
 
 Fonts can already join an f and an i into one shape. Veil Mono uses the same feature to find values and draw them another
 way. [How it works](docs/how-it-works.md) explains the rules, their order and what a font cannot do.
