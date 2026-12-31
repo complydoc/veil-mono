@@ -18,7 +18,7 @@
 <a href="https://complydoc.io/veil-mono/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/preview-dark.svg">
-    <img alt="An IBAN, a card number, an email, an API key and a hidden instruction, first in Geist Mono, then marked by Veil Mono Highlight, then covered by Veil Mono Redact" src=".github/images/preview-light.svg" width="100%">
+    <img alt="An email, a card number, an API key and an instruction to a model. Highlight colours each one. Redact covers the first three." src=".github/images/preview-light.svg" width="100%">
   </picture>
 </a>
 
