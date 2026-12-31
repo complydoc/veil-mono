@@ -1,6 +1,6 @@
 [project]
 name = "veil-mono"
-version = "0.1.0"
+version = "0.1.1"
 description = "Builds the Veil Mono fonts from Geist Mono"
 requires-python = ">=3.11"
 license = "MIT AND OFL-1.1"

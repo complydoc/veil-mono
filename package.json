@@ -1,6 +1,6 @@
 {
   "name": "@complydoc/veil-mono",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A monospace font that marks or covers IBANs, cards, emails, API keys and hidden characters",
   "license": "OFL-1.1",
   "homepage": "https://complydoc.io/veil-mono/",

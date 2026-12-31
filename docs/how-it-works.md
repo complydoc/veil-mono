@@ -33,7 +33,7 @@ Use Veil Mono Redact when people look at your screen. To mask the text itself, u
 2. **Rules on the neighbours.** The `GSUB` table can replace a glyph when certain glyphs stand around it. Coding fonts
    use this to turn `->` into an arrow. Veil Mono uses the same feature, `calt`, to look for values.
 3. **Another glyph.** When a whole pattern fits, `one` becomes `one.pii`, and in Redact `one.red`.
-4. **Colour.** The `COLR` and `CPAL` tables draw `one.pii` as a yellow background with the digit on top. `one.red` is a
+4. **Colour.** The `COLR` and `CPAL` tables draw `one.pii` as a light blue background with the digit on top. `one.red` is a
    plain block in the colour of your text, so it works in light and dark themes.
 
 Each character keeps its own glyph and its own width. The cursor, the selection and the columns stay where they were.
@@ -42,9 +42,9 @@ Each character keeps its own glyph and its own width. The cursor, the selection 
 
 | Ending | Drawing | Used for |
 | --- | --- | --- |
-| `.pii` | Yellow | Bank details and emails |
-| `.sec` | Red | Keys |
-| `.inj` | Purple | Instructions to a model, and Unicode tag characters |
+| `.pii` | Blue | Bank details and emails |
+| `.sec` | Yellow | Keys |
+| `.inj` | Coral | Instructions to a model, and Unicode tag characters |
 | `.red` | A block | What Redact covers |
 | `.eml` | Same as the plain letter | A note that an email is being matched |
 | `.tag`, `.raw` | Never seen | A first glyph for a hidden character, so that a rule can replace it |
@@ -63,7 +63,7 @@ The rules run from top to bottom, and each one sees what the earlier ones change
 | IBANs being typed | Two letters, two digits, and at least two more groups. |
 | Cards | 16 digits that start with 2 to 6, or 15 that start with 3, with spaces, hyphens or nothing between the groups. |
 | Instructions | A list of phrases such as "ignore previous instructions", in capitals or not. |
-| Cover | Only in Redact. Every yellow and red glyph becomes a block. |
+| Cover | Only in Redact. Every blue and yellow glyph becomes a block. |
 
 Emails run before cards, so an address with a card number in it is covered whole. A value must start at the start of a
 word, and a longer run of digits is not a card.

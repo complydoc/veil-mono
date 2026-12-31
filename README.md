@@ -18,7 +18,7 @@
 <a href="https://complydoc.io/veil-mono/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/preview-dark.svg">
-    <img alt="An IBAN, a card number, an email, an API key and a hidden instruction, first in Geist Mono, then marked by Veil Mono Highlight, then covered by Veil Mono Redact" src=".github/images/preview-light.svg" width="100%">
+    <img alt="An email, a card number, an API key and an instruction to a model. Highlight colours each one. Redact covers the first three." src=".github/images/preview-light.svg" width="100%">
   </picture>
 </a>
 
@@ -44,7 +44,7 @@ On a Mac with Homebrew:
 brew install --cask complydoc/tap/font-veil-mono
 ```
 
-Or download [the zip](https://complydoc.io/veil-mono/VeilMono-0.1.0.zip), open both `.ttf` files and choose **Install**.
+Or download [the zip](https://complydoc.io/veil-mono/VeilMono-0.1.1.zip), open both `.ttf` files and choose **Install**.
 Then pick **Veil Mono Highlight** or **Veil Mono Redact** in your editor.
 
 VS Code and Cursor also need `"editor.fontLigatures": true`. [The guide](https://complydoc.io/docs/guides/veil-mono/) has

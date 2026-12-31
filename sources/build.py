@@ -25,10 +25,11 @@ VERSION = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]["versi
 # A fixed date in the zip, so the same sources give the same bytes.
 ZIP_DATE = (2026, 12, 31, 0, 0, 0)
 
-PALETTE = ["#DC2626", "#FEE2E2", "#B45309", "#FEF3C7", "#7C3AED", "#EDE9FE", "#FFFFFF"]
-PURPLE, WHITE = 4, 6
+# The colours of the cats: blue, yellow and coral papers with one dark ink, then the coral of hidden characters.
+PALETTE = ["#1A2036", "#D3ECFD", "#FFEEBB", "#FFE0CB", "#FF8051", "#FFFFFF"]
+CORAL, WHITE = 4, 5
 # Background and text colour of each style, as places in the palette.
-STYLES = {"sec": (1, 0), "pii": (3, 2), "inj": (5, 4)}
+STYLES = {"pii": (1, 0), "sec": (2, 0), "inj": (3, 0)}
 
 ZERO_WIDTH = [0x00AD, 0x200B, 0x200C, 0x200D, 0x2060, 0xFEFF]
 TEXT_DIRECTION = [0x200E, 0x200F, *range(0x202A, 0x202F), *range(0x2066, 0x206A)]
@@ -97,10 +98,10 @@ class Drawings:
             self.draw_styles(char, pill)
 
         zero = self.draw_hidden("veil.zero", shape(block), shape(block, diamond[::-1]), ZERO_WIDTH)
-        self.layers[zero] = [(solid, PURPLE), (dot, WHITE)]
+        self.layers[zero] = [(solid, CORAL), (dot, WHITE)]
         frame = shape(box(30, -100, self.width - 30, 810), box(100, -30, self.width - 100, 740)[::-1])
         bidi = self.draw_hidden("veil.bidi", copy.deepcopy(frame), frame, TEXT_DIRECTION)
-        self.layers[bidi] = [(bidi, PURPLE)]
+        self.layers[bidi] = [(bidi, CORAL)]
 
         for char in rules.STYLED:
             if char != rules.NBSP:
