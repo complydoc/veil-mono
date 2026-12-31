@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "Veil Mono Highlight";
+  src: url("./fonts/VeilMono-Highlight.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Veil Mono Redact";
+  src: url("./fonts/VeilMono-Redact.woff2") format("woff2");
+  font-display: block;
+}
