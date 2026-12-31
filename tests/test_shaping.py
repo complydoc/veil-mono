@@ -65,11 +65,14 @@ def test_an_iban_is_covered_while_it_is_typed(typed):
 
 
 @pytest.mark.parametrize("value", [*IBANS, *CARDS, *EMAILS])
-@pytest.mark.parametrize("around", ["{}.", "{}, thanks", "ref-{}", "({})"])
+@pytest.mark.parametrize("around", ["{}.", "{}, thanks", "({})"])
 def test_punctuation_beside_a_value_is_left_alone(value, around):
-    if value in EMAILS and around.startswith("ref-"):
-        pytest.skip("the prefix is part of the address")
     assert marked(around.format(value), "pii") == value
+
+
+@pytest.mark.parametrize("value", [*IBANS, *CARDS])
+def test_a_prefix_with_a_hyphen_is_left_alone(value):
+    assert marked(f"ref-{value}", "pii") == value
 
 
 def test_the_full_stop_after_a_secret_is_left_alone():
