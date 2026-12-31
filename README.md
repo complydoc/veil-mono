@@ -44,7 +44,7 @@ On a Mac with Homebrew:
 brew install --cask complydoc/tap/font-veil-mono
 ```
 
-Or download [the zip](https://complydoc.io/veil-mono/VeilMono-0.1.0.zip), open both `.ttf` files and choose **Install**.
+Or download [the zip](https://complydoc.io/veil-mono/VeilMono-0.1.1.zip), open both `.ttf` files and choose **Install**.
 Then pick **Veil Mono Highlight** or **Veil Mono Redact** in your editor.
 
 VS Code and Cursor also need `"editor.fontLigatures": true`. [The guide](https://complydoc.io/docs/guides/veil-mono/) has
